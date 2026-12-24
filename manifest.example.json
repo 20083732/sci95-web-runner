@@ -1,0 +1,39 @@
+{
+  "title": "SCI95 BYOA Example Manifest",
+  "engine": "SCI95 Web Runner v0.1",
+  "count": 4,
+  "resources": [
+    {
+      "id": 0,
+      "type": 5,
+      "kind": "script_isd",
+      "default_slot": 0,
+      "original_name": "TASK0.ISD",
+      "stem": "TASK0"
+    },
+    {
+      "id": 1,
+      "type": 2,
+      "kind": "bmp8_buffer",
+      "default_slot": 0,
+      "original_name": "SAMPLE_BG.IBM",
+      "stem": "SAMPLE_BG"
+    },
+    {
+      "id": 2,
+      "type": 12,
+      "kind": "wav_once",
+      "default_slot": 0,
+      "original_name": "SAMPLE_SE.WAV",
+      "stem": "SAMPLE_SE"
+    },
+    {
+      "id": 3,
+      "type": 14,
+      "kind": "avi_once",
+      "default_slot": 0,
+      "original_name": "INTRO.AVI",
+      "stem": "INTRO"
+    }
+  ]
+}

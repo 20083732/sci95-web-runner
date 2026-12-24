@@ -1,0 +1,51 @@
+# Original & unpacked game assets (DO NOT COMMIT)
+ISD/
+isd/
+ISD_unpacked/
+ISD_decomplied/
+ISD_decompiled/
+IBM/
+ibm/
+IBM_unpacked/
+WAV/
+wav/
+BGM/
+bgm/
+AVI/
+avi/
+*.ISD
+*.IBM
+*.WAV
+*.AVI
+*.m4a
+*.mp4
+*.exe
+*.lst
+*.SAV
+*.MNT
+*.bin
+manifest.json
+manifest_*.json
+
+# Lowercase asset variants & extracted outputs
+*.isd
+*.ibm
+*.wav
+*.avi
+*.bmp
+*.sav
+*.mnt
+*_strings.txt
+*_preview.txt
+ALL_STRINGS_MERGED.txt
+
+# DROID / validation reports
+*.csv
+*.droid
+
+
+# OS & Python cache
+.DS_Store
+Thumbs.db
+__pycache__/
+*.pyc

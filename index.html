@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title> SCI95 Web Runner (v0.1)</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <span class="brand-dot"></span>
+      <span class="brand-title">SCI95 Web Runner</span>
+    </div>
+
+    <div class="toolbar">
+      <button id="btn-boot" class="tb-btn primary" title="从 TASK0 重新启动">重启 TASK0</button>
+      <button id="btn-pause" class="tb-btn">暂停</button>
+      <button id="btn-step" class="tb-btn" title="单步执行一条字节码指令">单步</button>
+      <span class="sep"></span>
+      <button id="btn-skip-text" class="tb-btn" title="按住 Ctrl 也可临时快进">跳过文字</button>
+      <button id="btn-skip-avi" class="tb-btn" title="自动跳过 LOGO.AVI 等视频">跳过 AVI</button>
+      <button id="btn-mute-bgm" class="tb-btn">静音 BGM</button>
+      <button id="btn-mute-wav" class="tb-btn">静音 WAV</button>
+      <span class="sep"></span>
+      <select id="sel-desktop" class="tb-select" title="虚拟桌面分辨率">
+        <option value="640x480" selected>640×480</option>
+        <option value="800x600">800×600</option>
+      </select>
+      <select id="sel-scale" class="tb-select" title="显示缩放">
+        <option value="fit" selected>自适应</option>
+        <option value="1">1.0x</option>
+        <option value="1.25">1.25x</option>
+        <option value="1.5">1.5x</option>
+        <option value="2">2.0x</option>
+      </select>
+      <button id="btn-debug-toggle" class="tb-btn active">调试面板</button>
+    </div>
+  </header>
+
+  <main class="workspace">
+    <section id="stage-wrap" class="stage-wrap">
+      <div id="sci-stage" class="sci-stage">
+        <div id="avi-overlay" class="avi-overlay" style="display:none;"></div>
+        <div id="boot-cover" class="boot-cover">
+          <div class="boot-card">
+            <div class="boot-tag">SCENARIO CONTROL SYSTEM 95</div>
+            <h1>SCI95 Web Runner</h1>
+            <p id="boot-status" class="boot-status">正在检测素材目录...</p>
+            <button id="btn-start-big" class="boot-btn">启动 TASK0（解锁音频并运行）</button>
+            <div class="boot-tips">
+              左键 / Enter / Space：推进与确认 &nbsp;·&nbsp; 右键 / Esc：取消 &nbsp;·&nbsp; 按住 Ctrl：快进文字
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <aside id="debug-drawer" class="debug-drawer">
+      <div class="dbg-section">
+        <div class="dbg-head">素材目录检测</div>
+        <div id="inv-grid" class="inv-grid"></div>
+      </div>
+
+      <div class="dbg-section">
+        <div class="dbg-head">活动任务 (32-Task Scheduler)</div>
+        <div class="tbl-wrap">
+          <table class="dbg-table">
+            <thead>
+              <tr><th>ID</th><th>剧本</th><th>PC</th><th>状态</th><th>目标</th></tr>
+            </thead>
+            <tbody id="task-table-body"></tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="dbg-section">
+        <div class="dbg-head">非零全局变量 (G / S)</div>
+        <pre id="var-view" class="dbg-pre"></pre>
+      </div>
+
+      <div class="dbg-section">
+        <div class="dbg-head">最近指令轨迹</div>
+        <pre id="trace-view" class="dbg-pre trace-pre"></pre>
+      </div>
+
+      <div class="dbg-section dbg-log-sec">
+        <div class="dbg-head">
+          <span>运行日志</span>
+          <button id="btn-clear-log" class="mini-btn">清空</button>
+        </div>
+        <div id="log-view" class="log-view"></div>
+      </div>
+    </aside>
+  </main>
+
+  <footer id="status-bar" class="statusbar">READY</footer>
+
+  <div id="modal-backdrop" class="modal-backdrop" style="display:none;">
+    <div class="win95-dialog">
+      <div class="sci-titlebar">
+        <span id="modal-title" class="sci-title-text">SCI95 Runner</span>
+      </div>
+      <div class="win95-dialog-body">
+        <p id="modal-body"></p>
+        <input id="modal-input" type="text" class="win95-input" style="display:none;" />
+        <div id="modal-buttons" class="win95-btn-row"></div>
+      </div>
+    </div>
+  </div>
+
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>
