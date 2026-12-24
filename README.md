@@ -1,5 +1,8 @@
 # SCI95 Web Runner
 
+[![SWH](https://archive.softwareheritage.org/badge/origin/https://github.com/20083732/sci95-web-runner/)](https://archive.softwareheritage.org/browse/origin/?origin_url=https://github.com/20083732/sci95-web-runner)
+
+
 A clean-room digital preservation toolchain and zero-dependency web runtime for legacy Windows 95 mixed-mode CD-ROM software built on the SCI95 bytecode virtual machine.
 
 ## Preservation Motivation
