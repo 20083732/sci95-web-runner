@@ -38,6 +38,9 @@ sci95-web-runner/
 │   └── decompile_sci_to_json.py  # 156-opcode CFG decompiler -> JSON IR & disassembly
 ├── css/
 │   └── style.css                 # Runner UI and Win95 window/dialog styling
+├── docs/
+│   ├── SCI95_CFG_Atlas.pdf                 #  Architectural flowcharts 
+│   └── SCI95_Reverse_Engineering_EN.pdf    #  Byte-level specification
 ├── js/
 │   ├── audio.js                  # WAV, CD-DA track emulation, and video overlay manager
 │   ├── bmp.js                    # Pure JS 8-bit paletted & 24/32-bit BMP decoder
